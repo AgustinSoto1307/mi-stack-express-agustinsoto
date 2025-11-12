@@ -1,5 +1,6 @@
 ==================================================
-## PROYECTO: Express App en Docker
+
+PROYECTO: Express App en Docker
 ==================================================
 
 DESCRIPCIÓN:
@@ -10,7 +11,8 @@ El objetivo es servir archivos estáticos y exponer una ruta API simple
 para verificar el correcto funcionamiento del entorno Dockerizado.
 
 ==================================================
-## REQUISITOS DEL SISTEMA:
+
+REQUISITOS DEL SISTEMA:
 -----------------------
 1. Docker Desktop instalado y en ejecución.
    - Versión recomendada: Docker Desktop 4.x o superior.
@@ -21,7 +23,8 @@ para verificar el correcto funcionamiento del entorno Dockerizado.
 3. (Opcional) Editor de texto o IDE como Visual Studio Code.
 
 ==================================================
-## ESTRUCTURA DEL PROYECTO SUS ARCHIVOS PRINCIPALES:
+
+ESTRUCTURA DEL PROYECTO SUS ARCHIVOS PRINCIPALES:
 -----------------------------------
 .
 ├── Dockerfile
@@ -32,7 +35,8 @@ para verificar el correcto funcionamiento del entorno Dockerizado.
     └── index.html (archivos estáticos opcionales)
 
 ==================================================
-## DESCRIPCIÓN DE ARCHIVOS CLAVE:
+
+DESCRIPCIÓN DE ARCHIVOS CLAVE:
 ------------------------------
 - Dockerfile:
   Define la imagen de Node.js (versión 18-alpine),
@@ -67,7 +71,8 @@ Antes de ejecutar el proyecto, asegurate de tener instalado lo siguiente:
 - 💻 **Visual Studio Code** o editor de texto similar
   
 ==================================================
-## INSTRUCCIONES DE USO:
+
+INSTRUCCIONES DE USO:
 ---------------------
 1. Construir y levantar el servicio:
    $ docker-compose up --build
@@ -107,7 +112,8 @@ Express ➜ Inicia servidor escuchando en puerto 3000
 Navegador ➜ Accede a http://localhost:3000 o /api
 
 ==================================================
-## NOTAS TÉCNICAS:
+
+NOTAS TÉCNICAS:
 ---------------
 - Imagen base: node:18-alpine
 - Puerto expuesto: 3000
@@ -116,7 +122,7 @@ Navegador ➜ Accede a http://localhost:3000 o /api
 - No requiere instalación manual de dependencias en el host.
 
 ==================================================
-## AUTOR:
+AUTOR:
 ------
 Proyecto de prueba y orquestación Docker realizado por Agustín Soto.
 ==================================================
