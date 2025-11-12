@@ -1,7 +1,4 @@
-==================================================
-
 PROYECTO: Express App en Docker
-==================================================
 
 DESCRIPCIÓN:
 -------------
@@ -10,7 +7,6 @@ contenedorizado mediante Docker y orquestado con Docker Compose.
 El objetivo es servir archivos estáticos y exponer una ruta API simple
 para verificar el correcto funcionamiento del entorno Dockerizado.
 
-==================================================
 
 REQUISITOS DEL SISTEMA:
 -----------------------
@@ -34,7 +30,6 @@ ESTRUCTURA DEL PROYECTO SUS ARCHIVOS PRINCIPALES:
 └── public/
     └── index.html (archivos estáticos opcionales)
 
-==================================================
 
 DESCRIPCIÓN DE ARCHIVOS CLAVE:
 ------------------------------
@@ -60,7 +55,7 @@ DESCRIPCIÓN DE ARCHIVOS CLAVE:
 | **package.json** | Lista las dependencias del proyecto y los metadatos de Node.js. |
 | **public/** | Carpeta opcional para archivos estáticos (HTML, CSS, imágenes, JS, etc.). |
 
-==================================================
+
 ## ⚙️ Requisitos Previos
 
 Antes de ejecutar el proyecto, asegurate de tener instalado lo siguiente:
@@ -70,7 +65,7 @@ Antes de ejecutar el proyecto, asegurate de tener instalado lo siguiente:
 - 🌐 Navegador web moderno (Chrome, Edge o Firefox)
 - 💻 **Visual Studio Code** o editor de texto similar
   
-==================================================
+
 
 INSTRUCCIONES DE USO:
 ---------------------
@@ -92,7 +87,7 @@ INSTRUCCIONES DE USO:
 4. Detener y eliminar contenedores:
    $ docker-compose down
 
-==================================================
+
 ## 🧱 Funcionamiento Técnico
 
 El servicio está compuesto por un solo contenedor (`express_app`) basado en la imagen oficial `node:18-alpine`.  
@@ -104,14 +99,13 @@ Cuando se levanta el servicio:
 4. Expone el puerto **3000** del contenedor para acceso externo.
 5. Ejecuta el servidor Express con `node app.js`.
 
-==================================================
+
 ### Flujo de ejecución
 Dockerfile ➜ Construye imagen con Node.js y dependencias
 Compose ➜ Crea el contenedor express_app
 Express ➜ Inicia servidor escuchando en puerto 3000
 Navegador ➜ Accede a http://localhost:3000 o /api
 
-==================================================
 
 NOTAS TÉCNICAS:
 ---------------
@@ -122,7 +116,7 @@ NOTAS TÉCNICAS:
 - No requiere instalación manual de dependencias en el host.
 
 ==================================================
-AUTOR:
+## AUTOR:
 ------
 Proyecto de prueba y orquestación Docker realizado por Agustín Soto.
 ==================================================
